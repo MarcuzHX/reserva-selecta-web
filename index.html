@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reserva Selecta</title>
+  <link rel="stylesheet" href="dist/css/style.css">
+</head>
+<body>
+  
+    <!-- HEADER -->
+    <header>
+        <!-- LOGO Y NOMBRE -->
+        <a href="index.html">
+            <img src="dist/icons/logo.ico" alt="Logo" width="48" height="48">
+            <strong>Reserva Selecta</strong>
+        </a>
+
+        <!-- NAV -->
+        <nav aria-label="Navegación principal">
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="dist/pages/origen.html">Origen</a></li>
+                <li><a href="dist/pages/contacto.html">Contacto</a></li>
+                <li><a href="#carrito">Carrito (0)</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- MAIN -->
+    <main>
+    
+        <!-- INICIO -->
+        <section id="inicio" aria-labelledby="titulo-inicio">
+            <h1 id="titulo-inicio">Reserva Selecta · Cafés Premium</h1>
+                <p>
+                    En <strong>Reserva Selecta</strong> creemos que cada taza comienza con un grano excepcional. 
+                    Te ofrecemos una cuidada selección de cafés de especialidad, provenientes de fincas únicas en 
+                    <em>Perú, Colombia y Etiopía</em>, cultivados con tradición y pasión.
+                </p>
+                <p>
+                    Nuestros granos se presentan en bolsas premium, preservando la frescura y el perfil de sabor que 
+                    distingue a los mejores cafés del mundo. Descubre notas <em>chocolatadas, frutales y florales</em>, 
+                    cuidadosamente tostadas para resaltar su carácter.
+                </p>
+                <p>
+                    Más que café, una experiencia selecta para quienes valoran lo auténtico y lo exclusivo.
+                </p>
+
+                <!-- CARRUSEL DE FOTOS -->
+                <div class="carrusel">
+                    <h2>Imagenes destacadas</h2>
+                    <div class="carrusel-contenedor">
+                        <figure>
+                            <img src="dist/img/cafe tostado.jpg" alt="Granos de café tostados" >
+                            <figcaption>Granos de café tostados</figcaption>
+                        </figure>
+
+                        <figure>
+                            <img src="dist/img/bolsa premium.jpg" alt="Bolsas de café premium" >
+                            <figcaption>Bolsas de café premium</figcaption>
+                        </figure>
+
+                        <figure>
+                            <img src="dist/img/v60.jpg" alt="Método V60 vertiendo" >
+                            <figcaption>Método V60</figcaption>
+                        </figure>
+
+                        <figure>
+                            <img src="dist/img/francesa.jpg" alt="Prensa francesa" >
+                            <figcaption>Prensa francesa</figcaption>
+                        </figure>
+
+                        <figure>
+                            <img src="dist/img/epresso.jpg" alt="Máquina de espresso">
+                            <figcaption>Espresso</figcaption>
+                        </figure>
+                    </div>
+                </div>
+        </section>
+
+
+        <!-- CATALOGO -->
+        <section id="catalogo">
+            <h2 id="titulo-catalogo">Nuestro catálogo</h2>
+            <div class="catalogo">
+
+                <!-- Producto 1 -->
+                <article aria-labelledby="p1-titulo" class="producto">
+                    <h3 id="p1-titulo">Andes Select 250g</h3>
+                    <p><strong>Precio:</strong> S/ 35.00</p>
+                    <figure>
+                        <img src="dist/img/espcialidad.jpg" alt="Bolsa de café Andes Select 250 gramos">
+                    </figure>
+                        <ul>
+                            <li>Origen: Perú (Cajamarca)</li>
+                            <li>Altitud: 1,600–1,900 m</li>
+                            <li>Proceso: Lavado</li>
+                            <li>Tueste: Medio</li>
+                            <li>Perfil: Chocolate, nuez, caramelo</li>
+                        </ul>
+                    <p>
+                        <a href="#comprar-andes" class="btn">Comprar ahora</a> · 
+                        <a href="#carrito-andes" class="btn">Añadir al carrito</a>
+                    </p>
+                </article>
+
+                <!-- Producto 2 -->
+                <article aria-labelledby="p2-titulo" class="producto">
+                <h3 id="p2-titulo">Arábica Reserva 500g</h3>
+                <p><strong>Precio:</strong> S/ 62.00</p>
+                <figure>
+                    <img src="dist/img/arabica.jpg" alt="Bolsa de café Arábica Reserva 500 gramos">
+                </figure>
+                <ul>
+                    <li>Origen: Colombia (Huila)</li>
+                    <li>Altitud: 1,700–2,000 m</li>
+                    <li>Proceso: Lavado</li>
+                    <li>Tueste: Medio-claro</li>
+                    <li>Perfil: Cítricos, panela, florales</li>
+                </ul>
+                <p>
+                    <a href="#comprar-arabica" class="btn">Comprar ahora</a> · 
+                    <a href="#carrito-arabica" class="btn">Añadir al carrito</a>
+                </p>
+                </article>
+
+                <!-- Producto 3 -->
+                <article aria-labelledby="p3-titulo" class="producto">
+                <h3 id="p3-titulo">Edición Limitada 375g</h3>
+                <p><strong>Precio:</strong> S/ 54.00</p>
+                <figure>
+                    <img src="dist/img/etiophy.jpg" alt="Bolsa de café edición limitada 375 gramos">
+                </figure>
+                <ul>
+                    <li>Origen: Etiopía (Yirgacheffe)</li>
+                    <li>Altitud: 1,800–2,100 m</li>
+                    <li>Proceso: Natural</li>
+                    <li>Tueste: Claro</li>
+                    <li>Perfil: Frutos rojos, jazmín, miel</li>
+                </ul>
+                <p>
+                    <a href="#comprar-limited" class="btn">Comprar ahora</a> · 
+                    <a href="#carrito-limited" class="btn">Añadir al carrito</a>
+                </p>
+                </article>
+            </div>
+        </section>
+
+
+        <!-- METODOS -->
+        <section aria-labelledby="titulo-metodos" class="metodos">
+            <h2 class="metodos-titulo">Maneras de preparar</h2>
+            <div class="metodos-linea">
+                <article class="metodo">
+                <h3>V60 (Vertido)</h3>
+                <ol>
+                    <li>Molido medio-fino</li>
+                    <li>Relación 1:15 café:agua</li>
+                    <li>Tiempo total ~2:30–3:00</li>
+                </ol>
+                </article>
+
+                <article class="metodo">
+                <h3>Prensa francesa</h3>
+                <ol>
+                    <li>Molido grueso</li>
+                    <li>Relación 1:12 a 1:15</li>
+                    <li>Inmersión 4 minutos</li>
+                </ol>
+                </article>
+
+                <article class="metodo">
+                <h3>Espresso</h3>
+                <ol>
+                    <li>Molido muy fino</li>
+                    <li>18–20 g de café para ~36–40 g en taza</li>
+                    <li>Tiempo objetivo ~25–30 s</li>
+                </ol>
+                </article>
+            </div>
+        </section>
+
+
+    </main>
+        <footer>
+            <section class="footer-contenedor" aria-label="Información del sitio">
+                <!-- NAV -->
+                <article>
+                <h3>NAVEGACIÓN</h3>
+                <ul>
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="/dist/pages/origen.html">Origen</a></li>
+                    <li><a href="/dist/pages/contacto.html">Contacto</a></li>
+                </ul>
+                </article>
+
+                <!-- CONTACTO -->
+                <article>
+                <h3>CONTACTO</h3>
+                <p>Av. Carlos Zavala 170 - Cercado de Lima</p>
+                <p>+51 919 749 451</p>
+                <p>ventas@reservaselecta.com</p>
+                </article>
+
+                <!-- REDES -->
+                <article>
+                <h3>SÍGUENOS</h3>
+                <p>
+                    <a href="https://facebook.com" target="_blank">Facebook</a> <br>
+                    <a href="https://instagram.com" target="_blank">Instagram</a>
+                </p>
+                </article>
+
+            </section>
+        </footer>
+    <script src="dist/js/inicio.js"></script>
+</body>
+</html>
+
